@@ -1,7 +1,7 @@
 
 from sqlalchemy.orm import Session
 
-from models import Document
+from database.models import Document
 
 
 def save_document_metadata(
